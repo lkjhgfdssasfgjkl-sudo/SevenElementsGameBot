@@ -11,7 +11,7 @@ TOKEN = os.getenv("BOT_TOKEN")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-        "🔥 به بازی Seven Elements خوش آمدی!\n\n"
+        "🔥 به بازی Seven Elements  خوش آمدی!\n\n"
         "قدرت عناصر در دستان توست!\n"
         "برای شروع بازی از /game استفاده کن."
     )
